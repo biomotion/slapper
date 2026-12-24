@@ -1,0 +1,65 @@
+{
+  "id": "whiny",
+  "name": "哭哭哀怨",
+  "description": "嘆氣、撒嬌、哭哭啼啼，越用力越委屈。",
+  "symbol": "😢",
+  "groups": {
+    "slap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-tap_05.caf",
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_04.caf",
+        "slap-punch_05.caf",
+        "slap-punch_06.caf",
+        "slap-punch_07.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.tap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-tap_05.caf"
+      ],
+      "gain": 0.85,
+      "rateJitter": 0.03
+    },
+    "slap.slap": {
+      "files": [
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.punch": {
+      "files": [
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_04.caf",
+        "slap-punch_05.caf",
+        "slap-punch_06.caf",
+        "slap-punch_07.caf"
+      ],
+      "rateJitter": 0.03
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# 紳士（gentleman）— credits
+
+Polite, surprised and indignant reactions for Slapper: tsk/ahem/hmph (slap.tap), "oh!", "oh my", "huh?", "what?", "beg your pardon", "excuse me, sir" (slap.slap), gasps, "ruuude!", "no sir!", "oh my god!" (slap.punch). Free-licensed voice clips of these exact phrases are scarce, so the pack combines several voices (mostly male; the "ruuude" is an old-person character voice) with surprised gasps. No free "how rude!" or "I say!" recording was found; AsterEyed's "ruuude" stands in for the former. All sources are free-licensed recordings by their authors; no audio from SlapMac or any commercial product is used.
+
+Common processing for every file: converted to mono, resampled to 48 kHz, 70 Hz high-pass, leading/trailing silence trimmed at −45 dBFS (5 ms pre-roll), loudness-normalised to a gated RMS of -16 dBFS with a look-ahead peak limiter at −1 dBFS, 5 ms fade-in / 10 ms fade-out, written as 16-bit little-endian PCM CAF with TPDF dither.
+
+Playback order of group `slap` (mildest → most intense) = the order of this table.
+
+| Our file | Original title | Author | Source | License | Modifications |
+|---|---|---|---|---|---|
+| `slap-tap_01.caf` | Tsk 2 | hollandm | <https://freesound.org/people/hollandm/sounds/691913/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | 4 dB below the pack target (a bare tongue click); from freesound.org HQ preview MP3 of sound #691913 |
+| `slap-tap_02.caf` | Ahem 1 | DrFortyseven | <https://freesound.org/people/DrFortyseven/sounds/436107/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #436107 |
+| `slap-tap_03.caf` | hmm.wav | kanyonwyvern | <https://freesound.org/people/kanyonwyvern/sounds/697497/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #697497 |
+| `slap-tap_04.caf` | Hmph.wav | owly-bee | <https://freesound.org/people/owly-bee/sounds/415345/> | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | from freesound.org HQ preview MP3 of sound #415345 |
+| `slap-slap_01.caf` | Oh! (Male) | DrFortyseven | <https://freesound.org/people/DrFortyseven/sounds/436108/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #436108 |
+| `slap-slap_02.caf` | Oh_1.wav | esperar | <https://freesound.org/people/esperar/sounds/170780/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #170780 |
+| `slap-slap_03.caf` | "Oh my" - male | philip1995 | <https://freesound.org/people/philip1995/sounds/372070/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | trim threshold −36 dBFS (laptop-mic noise floor); from freesound.org HQ preview MP3 of sound #372070 |
+| `slap-slap_04.caf` | Huh? - Vocal | davdud101 | <https://freesound.org/people/davdud101/sounds/150505/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | trim threshold −40 dBFS (mic noise floor); from freesound.org HQ preview MP3 of sound #150505 |
+| `slap-slap_05.caf` | Male_What_01 | Artmasterrich | <https://freesound.org/people/Artmasterrich/sounds/345458/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #345458 |
+| `slap-slap_06.caf` | Confused man saying "What?" | pfranzen | <https://freesound.org/people/pfranzen/sounds/685081/> | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | from freesound.org HQ preview MP3 of sound #685081 |
+| `slap-slap_07.caf` | beg your pardon.wav | steveukguy | <https://freesound.org/people/steveukguy/sounds/164603/> | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | from freesound.org HQ preview MP3 of sound #164603 |
+| `slap-slap_08.caf` | Excuse me sir, Telephone | macdaddyno1 | <https://freesound.org/people/macdaddyno1/sounds/340481/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | excerpt 0.00–1.62 s of the original; "Excuse me, sir" only (the trailing "Telephone" removed); from freesound.org HQ preview MP3 of sound #340481 |
+| `slap-slap_09.caf` | I'm sorry  (NPC, British Male) | theuncertainman | <https://freesound.org/people/theuncertainman/sounds/458075/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #458075 |
+| `slap-punch_01.caf` | Man Gasping | ranman22 | <https://freesound.org/people/ranman22/sounds/677888/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #677888 |
+| `slap-punch_02.caf` | Male Gasp 1.wav | jawbutch | <https://freesound.org/people/jawbutch/sounds/344407/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #344407 |
+| `slap-punch_03.caf` | rude1 | AsterEyed | <https://freesound.org/people/AsterEyed/sounds/850614/> | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | excerpt 0.25–2.05 s of the original; one "ruuude" only (trailing exhale removed); trim threshold −40 dBFS; from freesound.org HQ preview MP3 of sound #850614 |
+| `slap-punch_05.caf` | No sir! - British Male | theuncertainman | <https://freesound.org/people/theuncertainman/sounds/402022/> | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | from freesound.org HQ preview MP3 of sound #402022 |
+| `slap-punch_06.caf` | Oh my god.wav | Sami_Kullström | <https://freesound.org/people/Sami_Kullstr%C3%B6m/sounds/387941/> | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | from freesound.org HQ preview MP3 of sound #387941 |

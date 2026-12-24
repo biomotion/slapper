@@ -1,0 +1,70 @@
+{
+  "id": "cartoon",
+  "name": "卡通（彈簧、叭叭、滑倒）",
+  "description": "彈簧、叭叭喇叭、滑倒，經典卡通音效。",
+  "symbol": "🤪",
+  "formatVersion": 2,
+  "category": "effect",
+  "groups": {
+    "slap": {
+      "files": [
+        "slap_01.caf",
+        "slap_02.caf",
+        "slap_03.caf",
+        "slap_04.caf",
+        "slap_05.caf",
+        "slap_06.caf",
+        "slap_07.caf",
+        "slap_08.caf",
+        "slap_09.caf",
+        "slap_10.caf",
+        "slap_11.caf",
+        "slap_12.caf",
+        "slap_13.caf",
+        "slap_14.caf",
+        "slap_15.caf",
+        "slap_16.caf",
+        "slap_17.caf",
+        "slap_18.caf",
+        "slap_19.caf",
+        "slap_20.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.tap": {
+      "files": [
+        "slap_01.caf",
+        "slap_02.caf",
+        "slap_03.caf",
+        "slap_04.caf",
+        "slap_05.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.slap": {
+      "files": [
+        "slap_06.caf",
+        "slap_07.caf",
+        "slap_08.caf",
+        "slap_09.caf",
+        "slap_10.caf",
+        "slap_11.caf",
+        "slap_12.caf",
+        "slap_13.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.punch": {
+      "files": [
+        "slap_14.caf",
+        "slap_15.caf",
+        "slap_16.caf",
+        "slap_17.caf",
+        "slap_18.caf",
+        "slap_19.caf",
+        "slap_20.caf"
+      ],
+      "rateJitter": 0.03
+    }
+  }
+}

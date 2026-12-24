@@ -1,0 +1,65 @@
+{
+  "id": "gentleman",
+  "name": "紳士",
+  "description": "有禮貌的抗議：嘖、咳咳，到「太失禮了！」。",
+  "symbol": "🎩",
+  "groups": {
+    "slap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-slap_07.caf",
+        "slap-slap_08.caf",
+        "slap-slap_09.caf",
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_05.caf",
+        "slap-punch_06.caf"
+      ],
+      "rateJitter": 0.02
+    },
+    "slap.tap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf"
+      ],
+      "gain": 0.85,
+      "rateJitter": 0.02
+    },
+    "slap.slap": {
+      "files": [
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-slap_07.caf",
+        "slap-slap_08.caf",
+        "slap-slap_09.caf"
+      ],
+      "rateJitter": 0.02
+    },
+    "slap.punch": {
+      "files": [
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_05.caf",
+        "slap-punch_06.caf"
+      ],
+      "rateJitter": 0.02
+    }
+  }
+}

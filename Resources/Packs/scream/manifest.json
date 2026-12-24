@@ -1,0 +1,70 @@
+{
+  "id": "scream",
+  "name": "女生尖叫",
+  "description": "從倒抽一口氣到放聲尖叫，連續拍會一路升級。",
+  "symbol": "😱",
+  "formatVersion": 2,
+  "category": "voice",
+  "playMode": "escalation",
+  "groups": {
+    "slap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-tap_05.caf",
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-slap_07.caf",
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_04.caf",
+        "slap-punch_05.caf",
+        "slap-punch_06.caf",
+        "slap-punch_07.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.tap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-tap_05.caf"
+      ],
+      "gain": 0.85,
+      "rateJitter": 0.03
+    },
+    "slap.slap": {
+      "files": [
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-slap_07.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.punch": {
+      "files": [
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_04.caf",
+        "slap-punch_05.caf",
+        "slap-punch_06.caf",
+        "slap-punch_07.caf"
+      ],
+      "rateJitter": 0.03
+    }
+  }
+}

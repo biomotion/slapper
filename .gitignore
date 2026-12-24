@@ -1,0 +1,15 @@
+.build/
+build/
+dist/
+recordings/
+usb-watch-logs/
+logs/
+*.o
+.DS_Store
+.swiftpm/
+
+# Placeholder clips made locally with macOS `say` (its voices may not be redistributed)
+probe-kit/toolchain/SlapperSkeleton/Resources/Sounds/
+
+# Rendered UI screenshots (regenerable, ~50 MB; not linked from any doc)
+docs/screenshots/

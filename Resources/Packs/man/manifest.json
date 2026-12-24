@@ -1,0 +1,69 @@
+{
+  "id": "man",
+  "name": "男生哀號",
+  "description": "嗯哼、唉唷到放聲慘叫，男生的痛呼。",
+  "symbol": "😫",
+  "groups": {
+    "slap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-tap_05.caf",
+        "slap-tap_06.caf",
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-slap_07.caf",
+        "slap-slap_08.caf",
+        "slap-slap_09.caf",
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_04.caf",
+        "slap-punch_05.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.tap": {
+      "files": [
+        "slap-tap_01.caf",
+        "slap-tap_02.caf",
+        "slap-tap_03.caf",
+        "slap-tap_04.caf",
+        "slap-tap_05.caf",
+        "slap-tap_06.caf"
+      ],
+      "gain": 0.85,
+      "rateJitter": 0.03
+    },
+    "slap.slap": {
+      "files": [
+        "slap-slap_01.caf",
+        "slap-slap_02.caf",
+        "slap-slap_03.caf",
+        "slap-slap_04.caf",
+        "slap-slap_05.caf",
+        "slap-slap_06.caf",
+        "slap-slap_07.caf",
+        "slap-slap_08.caf",
+        "slap-slap_09.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "slap.punch": {
+      "files": [
+        "slap-punch_01.caf",
+        "slap-punch_02.caf",
+        "slap-punch_03.caf",
+        "slap-punch_04.caf",
+        "slap-punch_05.caf"
+      ],
+      "rateJitter": 0.03
+    }
+  }
+}

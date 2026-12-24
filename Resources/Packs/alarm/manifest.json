@@ -1,0 +1,37 @@
+{
+  "id": "alarm",
+  "name": "防盜警報",
+  "description": "防盜用的警笛、警鈴和汽車防盜器（循環播放）。",
+  "symbol": "🚨",
+  "groups": {
+    "alarm.siren1": {
+      "files": [
+        "alarm-siren1_01.caf"
+      ]
+    },
+    "alarm.siren2": {
+      "files": [
+        "alarm-siren2_01.caf"
+      ]
+    },
+    "alarm.siren3": {
+      "files": [
+        "alarm-siren3_01.caf"
+      ]
+    },
+    "alarm.armed": {
+      "files": [
+        "alarm-armed_01.caf",
+        "alarm-armed_02.caf",
+        "alarm-armed_03.caf"
+      ]
+    },
+    "alarm.disarmed": {
+      "files": [
+        "alarm-disarmed_01.caf",
+        "alarm-disarmed_02.caf",
+        "alarm-disarmed_03.caf"
+      ]
+    }
+  }
+}

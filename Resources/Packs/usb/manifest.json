@@ -1,0 +1,44 @@
+{
+  "id": "usb",
+  "name": "USB 插拔",
+  "description": "USB 插入、拔除，以及充電器接上、拔掉的提示音。",
+  "symbol": "🔌",
+  "groups": {
+    "usb.attach": {
+      "files": [
+        "usb-attach_01.caf",
+        "usb-attach_02.caf",
+        "usb-attach_03.caf",
+        "usb-attach_04.caf",
+        "usb-attach_05.caf",
+        "usb-attach_06.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "usb.detach": {
+      "files": [
+        "usb-detach_01.caf",
+        "usb-detach_02.caf",
+        "usb-detach_03.caf",
+        "usb-detach_04.caf",
+        "usb-detach_05.caf",
+        "usb-detach_06.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "power.connect": {
+      "files": [
+        "power-connect_01.caf",
+        "power-connect_02.caf",
+        "power-connect_03.caf"
+      ]
+    },
+    "power.disconnect": {
+      "files": [
+        "power-disconnect_01.caf",
+        "power-disconnect_02.caf",
+        "power-disconnect_03.caf"
+      ]
+    }
+  }
+}

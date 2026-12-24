@@ -1,0 +1,30 @@
+{
+  "id": "lid",
+  "name": "開蓋／闔蓋",
+  "description": "開蓋、闔蓋各自的提示音效。",
+  "symbol": "💻",
+  "groups": {
+    "lid.open": {
+      "files": [
+        "lid-open_01.caf",
+        "lid-open_02.caf",
+        "lid-open_03.caf",
+        "lid-open_04.caf",
+        "lid-open_05.caf",
+        "lid-open_06.caf"
+      ],
+      "rateJitter": 0.03
+    },
+    "lid.close": {
+      "files": [
+        "lid-close_01.caf",
+        "lid-close_02.caf",
+        "lid-close_03.caf",
+        "lid-close_04.caf",
+        "lid-close_05.caf",
+        "lid-close_06.caf"
+      ],
+      "rateJitter": 0.03
+    }
+  }
+}

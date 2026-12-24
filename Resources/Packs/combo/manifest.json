@@ -1,0 +1,178 @@
+{
+  "id": "combo",
+  "name": "連擊（格鬥遊戲風）",
+  "description": "打擊音效加上連擊播報員和 K.O.，格鬥遊戲風。",
+  "symbol": "👊",
+  "formatVersion": 2,
+  "category": "combo",
+  "playMode": "combo",
+  "groups": {
+    "combo.hit.light": {
+      "files": [
+        "combo-hit-light_01.caf",
+        "combo-hit-light_02.caf",
+        "combo-hit-light_03.caf",
+        "combo-hit-light_04.caf",
+        "combo-hit-light_05.caf",
+        "combo-hit-light_06.caf",
+        "combo-hit-light_07.caf",
+        "combo-hit-light_08.caf"
+      ],
+      "gain": 1.0,
+      "rateJitter": 0.05
+    },
+    "combo.hit.medium": {
+      "files": [
+        "combo-hit-medium_01.caf",
+        "combo-hit-medium_02.caf",
+        "combo-hit-medium_03.caf",
+        "combo-hit-medium_04.caf",
+        "combo-hit-medium_05.caf",
+        "combo-hit-medium_06.caf",
+        "combo-hit-medium_07.caf",
+        "combo-hit-medium_08.caf"
+      ],
+      "gain": 0.9,
+      "rateJitter": 0.05
+    },
+    "combo.hit.heavy": {
+      "files": [
+        "combo-hit-heavy_01.caf",
+        "combo-hit-heavy_02.caf",
+        "combo-hit-heavy_03.caf",
+        "combo-hit-heavy_04.caf",
+        "combo-hit-heavy_05.caf",
+        "combo-hit-heavy_06.caf",
+        "combo-hit-heavy_07.caf",
+        "combo-hit-heavy_08.caf",
+        "combo-hit-heavy_09.caf"
+      ],
+      "gain": 1.0,
+      "rateJitter": 0.04
+    },
+    "combo.tier1": {
+      "files": [
+        "combo-tier1_01.caf",
+        "combo-tier1_02.caf"
+      ]
+    },
+    "combo.tier2": {
+      "files": [
+        "combo-tier2_01.caf",
+        "combo-tier2_02.caf",
+        "combo-tier2_03.caf"
+      ]
+    },
+    "combo.tier3": {
+      "files": [
+        "combo-tier3_01.caf",
+        "combo-tier3_02.caf",
+        "combo-tier3_03.caf"
+      ]
+    },
+    "combo.tier4": {
+      "files": [
+        "combo-tier4_01.caf",
+        "combo-tier4_02.caf",
+        "combo-tier4_03.caf"
+      ]
+    },
+    "combo.tier5": {
+      "files": [
+        "combo-tier5_01.caf",
+        "combo-tier5_02.caf",
+        "combo-tier5_03.caf",
+        "combo-tier5_04.caf"
+      ]
+    },
+    "combo.tier6": {
+      "files": [
+        "combo-tier6_01.caf",
+        "combo-tier6_02.caf",
+        "combo-tier6_03.caf",
+        "combo-tier6_04.caf",
+        "combo-tier6_05.caf"
+      ]
+    },
+    "combo.tier7": {
+      "files": [
+        "combo-tier7_01.caf",
+        "combo-tier7_02.caf",
+        "combo-tier7_03.caf",
+        "combo-tier7_04.caf",
+        "combo-tier7_05.caf"
+      ]
+    },
+    "combo.tier8": {
+      "files": [
+        "combo-tier8_01.caf",
+        "combo-tier8_02.caf",
+        "combo-tier8_03.caf"
+      ]
+    },
+    "combo.ko": {
+      "files": [
+        "combo-ko_01.caf",
+        "combo-ko_02.caf",
+        "combo-ko_03.caf"
+      ]
+    },
+    "slap": {
+      "files": [
+        "combo-hit-medium_01.caf",
+        "combo-hit-medium_02.caf",
+        "combo-hit-medium_03.caf",
+        "combo-hit-medium_04.caf",
+        "combo-hit-medium_05.caf",
+        "combo-hit-medium_06.caf",
+        "combo-hit-medium_07.caf",
+        "combo-hit-medium_08.caf"
+      ],
+      "gain": 0.9,
+      "rateJitter": 0.05
+    },
+    "slap.tap": {
+      "files": [
+        "combo-hit-light_01.caf",
+        "combo-hit-light_02.caf",
+        "combo-hit-light_03.caf",
+        "combo-hit-light_04.caf",
+        "combo-hit-light_05.caf",
+        "combo-hit-light_06.caf",
+        "combo-hit-light_07.caf",
+        "combo-hit-light_08.caf"
+      ],
+      "gain": 1.0,
+      "rateJitter": 0.05
+    },
+    "slap.slap": {
+      "files": [
+        "combo-hit-medium_01.caf",
+        "combo-hit-medium_02.caf",
+        "combo-hit-medium_03.caf",
+        "combo-hit-medium_04.caf",
+        "combo-hit-medium_05.caf",
+        "combo-hit-medium_06.caf",
+        "combo-hit-medium_07.caf",
+        "combo-hit-medium_08.caf"
+      ],
+      "gain": 0.9,
+      "rateJitter": 0.05
+    },
+    "slap.punch": {
+      "files": [
+        "combo-hit-heavy_01.caf",
+        "combo-hit-heavy_02.caf",
+        "combo-hit-heavy_03.caf",
+        "combo-hit-heavy_04.caf",
+        "combo-hit-heavy_05.caf",
+        "combo-hit-heavy_06.caf",
+        "combo-hit-heavy_07.caf",
+        "combo-hit-heavy_08.caf",
+        "combo-hit-heavy_09.caf"
+      ],
+      "gain": 1.0,
+      "rateJitter": 0.04
+    }
+  }
+}

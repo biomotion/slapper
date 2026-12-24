@@ -1,0 +1,16 @@
+{
+  "id": "creak",
+  "name": "蓋子吱嘎聲",
+  "description": "隨開闔速度變化的吱嘎聲（蓋子吱嘎聲用）。",
+  "symbol": "🚪",
+  "groups": {
+    "lid.creak": {
+      "files": [
+        "lid-creak_01.caf",
+        "lid-creak_02.caf",
+        "lid-creak_03.caf",
+        "lid-creak_04.caf"
+      ]
+    }
+  }
+}

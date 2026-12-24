@@ -1,0 +1,10 @@
+[
+  { "name": "my own SanDisk stick (exact unit)", "vid": "0x0781", "pid": "0x5581", "serial": "4C530001230512116243", "sound": "my-stick.wav" },
+  { "name": "any iPhone, attach only", "vid": "0x05AC", "category": "iPhone", "on": ["attach"], "sound": "iphone-hello.wav" },
+  { "name": "any Logitech device", "vid": "0x046D", "sound": "logi.wav" },
+  { "category": "dock", "sound": "dock.wav" },
+  { "category": "storage", "sound": "storage.wav" },
+  { "category": "keyboard", "sound": "keyboard.wav" },
+  { "on": ["attach"], "sound": "default-in.wav" },
+  { "on": ["detach"], "sound": "default-out.wav" }
+]
