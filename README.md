@@ -20,15 +20,27 @@
 - **只在一台 MacBook Air（M5）、macOS 27 上開發和檢查過**，其他機型和 macOS 版本都沒試過。
 - **自動測試涵蓋程式邏輯，但實機操作還沒有完整驗證**，例如拍打手感、真正的 USB 插拔、闔蓋睡眠、防盜警報、相機和闔蓋不睡。
 - **拍打的觸發門檻還沒校正**，沿用別人在 MacBook Pro 上量的數字。太鈍或太靈敏時，請調「設定 › 拍打 › 觸發力道」。
-- **沒有提供編譯好的下載檔**，要自己從原始碼編譯。
+- **App 沒有經過 Apple 公證**，第一次打開會被 macOS 擋下，要手動允許（見[安裝](#安裝)）。
 
 ## 需求
 
 - 有內建動作感測器的 Apple Silicon MacBook。依其他開源專案的回報，M1 Pro／Max 和 M2 以後的機型有，M1 MacBook Air、Intel Mac 和桌上型 Mac 沒有。
 - macOS 14.6 以上。
-- 編譯需要 Command Line Tools（Swift 6），不需要 Xcode。
+- 只有自己編譯時才需要 Command Line Tools（Swift 6），不需要 Xcode。
 
 ## 安裝
+
+### 下載 DMG
+
+1. 到 [Releases](https://github.com/biomotion/slapper/releases/latest) 下載 `.dmg` 檔並打開，把 Slapper 拖到「應用程式」資料夾。
+2. 打開 Slapper。第一次會被 macOS 擋下：到「系統設定 › 隱私權與安全性」，往下捲，在 Slapper 那一行按「仍要打開」。
+3. 看螢幕右上角選單列的 ✋，照歡迎流程走：調主音量、選用途、試拍一下。
+
+**更新**：結束 Slapper，下載新的 DMG，拖進「應用程式」取代舊的。設定、拍打次數和匯入的音效包都會保留。
+
+想要每次登入都自動打開：✋ › 設定… › 一般 › 打開「登入時自動打開」。
+
+### 從原始碼安裝
 
 1. 打開「終端機」，裝好 Command Line Tools。已經裝過會顯示 `already installed`，直接下一步：
 
@@ -44,15 +56,11 @@
    make setup
    ```
 
-   第一次編譯要幾分鐘，過程中看到 `ld: warning … not found` 是正常的。完成後 Slapper 會裝在 `~/Applications/Slapper.app` 並自動打開。
+   第一次編譯要幾分鐘，過程中看到 `ld: warning … not found` 是正常的。完成後 Slapper 會裝在 `~/Applications/Slapper.app` 並自動打開，接著照歡迎流程走。
 
-3. 看螢幕右上角選單列的 ✋，照歡迎流程走：調主音量、選用途、試拍一下。
+**更新**：在專案資料夾執行 `git pull && make setup`。
 
-想要每次登入都自動打開：✋ › 設定… › 一般 › 打開「登入時自動打開」。
-
-**更新**：在專案資料夾執行 `git pull && make setup`。設定、拍打次數和匯入的音效包都會保留。
-
-**裝到另一台 Mac**：執行 `make dmg`，會在 `dist/` 產生拖曳安裝的 DMG，那台 Mac 不需要 Command Line Tools。App 是 ad-hoc 簽章、沒有經過 Apple 公證，所以第一次打開會被擋，要到「系統設定 › 隱私權與安全性」按「仍要打開」。
+**自己做 DMG**：執行 `make dmg`，會在 `dist/` 產生拖曳安裝的 DMG。
 
 ## 怎麼用
 
@@ -120,7 +128,9 @@
 
 ## 移除
 
-先在「設定 › 一般」關掉「登入時自動打開」，再到專案資料夾執行：
+先在「設定 › 一般」關掉「登入時自動打開」，再結束 Slapper。
+
+用 DMG 安裝的，把「應用程式」裡的 Slapper 丟到垃圾桶。從原始碼安裝的，到專案資料夾執行：
 
 ```bash
 make uninstall   # 只移除 App，保留設定、記錄檔和入侵者照片

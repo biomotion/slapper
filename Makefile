@@ -116,6 +116,8 @@ app: build
 	rm -rf $(APP)
 	mkdir -p $(CONTENTS)/MacOS $(CONTENTS)/Resources
 	cp "$$($(SWIFT_BUILD) -c release --show-bin-path)/$(APP_NAME)" $(EXE)
+	@# Drop the debug map: it holds the absolute source paths of the Mac that built the app.
+	strip -S $(EXE)
 	@# SwiftPM stamps LC_BUILD_VERSION sdk = deployment target (14.6); restore the real SDK version so
 	@# AppKit/SwiftUI use current (not compatibility) behaviour.
 	vtool -set-build-version macos $(MIN_MACOS) $(SDK_VERSION) -replace -output $(EXE).tmp $(EXE) && mv $(EXE).tmp $(EXE)
